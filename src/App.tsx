@@ -4,6 +4,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { ThemeProvider } from "next-themes";
+import ScrollManager from "./components/ScrollManager";
 import Index from "./pages/Index";
 import CloudPricing from "./pages/CloudPricing";
 import ServicePage from "./pages/ServicePage";
@@ -20,6 +21,7 @@ const App = () => (
         <Toaster />
         <Sonner />
         <BrowserRouter>
+          <ScrollManager />
           <Routes>
             <Route path="/" element={<Index />} />
             <Route path="/cloud-pricing" element={<CloudPricing />} />
