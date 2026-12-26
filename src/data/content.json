@@ -211,7 +211,10 @@
   },
   "newsletter": {
     "title": "Newsletter abonnieren",
-    "subtitle": "Bleiben Sie auf dem Laufenden über unsere neuesten Services und Angebote"
+    "subtitle": "Bleiben Sie auf dem Laufenden über unsere neuesten Services und Angebote",
+    "loadButton": "Anmeldeformular laden",
+    "loadNote": "Das Formular kommt vom Anbieter beehiiv aus den USA. Erst wenn Sie auf den Knopf klicken, wird es geladen. Dabei erhält beehiiv Ihre IP-Adresse und kann Cookies setzen.",
+    "privacyLink": "Mehr in der Datenschutzerklärung"
   },
   "footer": {
     "brandName": "Gerda Hilft",
@@ -225,30 +228,29 @@
   "impressum": {
     "title": "Impressum",
     "company": {
-      "name": "Schülerfirma IT-Support",
-      "subtitle": "(Schülerprojekt der Gerda-Taro-Schule)",
-      "address": {
-        "lines": [
-          "c/o Gerda-Taro-Schule",
-          "Telemannstraße 9",
-          "04107 Leipzig"
-        ]
+      "name": "Gerda hilft – IT-Support Schülerfirma",
+      "management": "Geschäftsführer: Rafael Beck\nPädagogische Begleitung: Herr Tempel"
+    },
+    "sections": [
+      {
+        "title": "Schule",
+        "content": "Ein Schülerprojekt der Gerda-Taro-Schule, Gymnasium der Stadt Leipzig\nTelemannstraße 9\n04107 Leipzig"
       },
-      "email": "schuelerfirma-it-support@gts.lernsax.de"
-    },
-    "management": {
-      "title": "Geschäftsführung",
-      "content": "Geschäftsführer: Rafael Beck\nStellvertreter: Anton Obermair\nPädagogische Begleitung: Herr Tempel"
-    },
-    "authors": {
-      "title": "Weitere Autoren",
-      "description": "Die folgenden Personen sind für ihre Inhalte verantwortlich:",
-      "list": [
-        "Ole Reichenbach",
-        "Johann Scheibitz",
-        "Adrian Arestau",
-        "Niclas Forner"
-      ]
+      {
+        "title": "Vertreten durch",
+        "content": "Jessica Sommer, kommissarische Schulleiterin"
+      },
+      {
+        "title": "Schulträger",
+        "content": "Stadt Leipzig, Amt für Schule\n04092 Leipzig"
+      }
+    ],
+    "contact": {
+      "title": "Kontakt",
+      "email": "tickets@gerda-hilft.de",
+      "phone": "0341 1490980-0",
+      "phoneLink": "+4934114909800",
+      "phoneNote": "(Sekretariat der Schule)"
     },
     "links": {
       "title": "Haftung für Links",
@@ -261,16 +263,16 @@
     "responsible": {
       "title": "Verantwortlich für die Datenverarbeitung",
       "company": {
-        "name": "Schülerfirma IT-Support (Projekt der Gerda-Taro-Schule)",
+        "name": "Gerda-Taro-Schule, Gymnasium der Stadt Leipzig",
         "address": {
           "lines": [
-            "c/o Gerda-Taro-Schule",
+            "vertreten durch die Schulleitung",
             "Telemannstraße 9",
             "04107 Leipzig"
           ]
         },
         "email": "schuelerfirma-it-support@gts.lernsax.de",
-        "management": "Projektbegleiter: Herr Tempel\nGeschäftsführer: Rafael Beck, Stellvertreter: Anton Obermair"
+        "management": "Ansprechpartner für die Website: Schülerfirma IT-Support „Gerda hilft“\nGeschäftsführer: Rafael Beck, pädagogische Begleitung: Herr Tempel"
       }
     },
     "accessData": {
@@ -292,7 +294,7 @@
     },
     "personalData": {
       "title": "3. Umgang mit personenbezogenen Daten",
-      "content": "Personenbezogene Daten (z. B. Name, E-Mail-Adresse) werden nur erhoben, genutzt, wenn Sie mit uns über die E-Mail Adresse Kontakt aufnehmen. Die Daten werden nur in besonderen Fällen und nur mit Ihrer Zustimmung weitergegeben. In diesem Fall kontaktieren wir Sie per E-Mail."
+      "content": "Personenbezogene Daten (z. B. Name, E-Mail-Adresse) werden nur erhoben und genutzt, wenn Sie uns per E-Mail kontaktieren oder unseren Newsletter abonnieren. Die Daten werden nur in besonderen Fällen und nur mit Ihrer Zustimmung weitergegeben. In diesem Fall kontaktieren wir Sie per E-Mail."
     },
     "rights": {
       "title": "4. Rechte der betroffenen Personen",
@@ -307,8 +309,23 @@
       "title": "5. Einsatz von externen Links",
       "content": "Unsere Website kann Links zu externen Seiten enthalten. Für die Inhalte dieser Seiten sind ausschließlich deren Betreiber verantwortlich."
     },
+    "newsletter": {
+      "title": "6. Newsletter",
+      "paragraphs": [
+        "Auf unserer Startseite können Sie unseren Newsletter abonnieren. Das Formular und den Versand übernimmt der Dienst beehiiv (beehiiv Inc., 228 Park Avenue S, #29976, New York, NY 10003, USA).",
+        "Das Formular wird erst geladen, wenn Sie auf „Anmeldeformular laden“ klicken. Dann erhält beehiiv Ihre IP-Adresse und technische Angaben zu Ihrem Browser und kann Cookies setzen. Rechtsgrundlage ist Ihre Einwilligung durch den Klick (§ 25 Abs. 1 TDDDG, Art. 6 Abs. 1 lit. a DSGVO). Ohne Klick werden keine Daten an beehiiv übertragen.",
+        "Wenn Sie den Newsletter abonnieren, speichert beehiiv Ihre E-Mail-Adresse in unserem Auftrag und verschickt den Newsletter an Sie. beehiiv kann dabei auswerten, ob eine Ausgabe geöffnet und welche Links angeklickt werden. Rechtsgrundlage ist auch hier Ihre Einwilligung. Sie können sie jederzeit widerrufen, zum Beispiel über den Abmeldelink im Newsletter oder mit einer E-Mail an uns. Danach löschen wir Ihre Adresse aus dem Verteiler.",
+        "beehiiv verarbeitet die Daten in den USA. Grundlage dafür sind die Standardvertragsklauseln der EU-Kommission (Art. 46 DSGVO)."
+      ],
+      "linkText": "Datenschutzerklärung von beehiiv",
+      "linkUrl": "https://www.beehiiv.com/privacy"
+    },
+    "fonts": {
+      "title": "7. Schriftarten",
+      "content": "Die Schriftart Inter laden wir von unserem eigenen Server. Dabei werden keine Daten an andere Anbieter übertragen."
+    },
     "footer": {
-      "date": "Stand dieser Datenschutzerklärung: Juli 2025",
+      "date": "Stand dieser Datenschutzerklärung: Dezember 2026",
       "update": "Diese Erklärung wird bei Bedarf aktualisiert, um den rechtlichen Anforderungen zu entsprechen."
     }
   },

@@ -4,7 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { content } from "@/lib/content";
 
 const Impressum = () => {
-  const email = content.impressum.company.email;
+  const email = content.impressum.contact.email;
   const mailtoLink = `mailto:${email}`;
 
   return (
@@ -20,41 +20,29 @@ const Impressum = () => {
               <CardContent className="space-y-6">
                 <div>
                   <h2 className="text-xl font-semibold mb-4">{content.impressum.company.name}</h2>
-                  <p className="text-muted-foreground mb-2">
-                    {content.impressum.company.subtitle}
+                  <p className="text-muted-foreground whitespace-pre-line">
+                    {content.impressum.company.management}
                   </p>
-                  <p className="text-muted-foreground mb-2">
-                    {content.impressum.company.address.lines.map((line, index) => (
-                      <span key={index}>
-                        {line}
-                        {index < content.impressum.company.address.lines.length - 1 && <br />}
-                      </span>
-                    ))}
-                  </p>
+                </div>
+
+                {content.impressum.sections.map((section) => (
+                  <div key={section.title}>
+                    <h3 className="text-lg font-semibold mb-3">{section.title}</h3>
+                    <p className="text-muted-foreground whitespace-pre-line">{section.content}</p>
+                  </div>
+                ))}
+
+                <div>
+                  <h3 className="text-lg font-semibold mb-3">{content.impressum.contact.title}</h3>
                   <p className="text-muted-foreground">
                     E-Mail: <a href={mailtoLink} className="text-primary hover:underline">
                       {email}
                     </a>
+                    <br />
+                    Telefon: <a href={`tel:${content.impressum.contact.phoneLink}`} className="text-primary hover:underline">
+                      {content.impressum.contact.phone}
+                    </a> {content.impressum.contact.phoneNote}
                   </p>
-                </div>
-
-                <div>
-                  <h3 className="text-lg font-semibold mb-3">{content.impressum.management.title}</h3>
-                  <p className="text-muted-foreground whitespace-pre-line">
-                    {content.impressum.management.content}
-                  </p>
-                </div>
-
-                <div>
-                  <h3 className="text-lg font-semibold mb-3">{content.impressum.authors.title}</h3>
-                  <p className="text-muted-foreground">
-                    {content.impressum.authors.description}
-                  </p>
-                  <ul className="list-disc list-inside text-muted-foreground mt-2 space-y-1">
-                    {content.impressum.authors.list.map((author, index) => (
-                      <li key={index}>{author}</li>
-                    ))}
-                  </ul>
                 </div>
 
                 <div>

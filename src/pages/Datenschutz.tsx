@@ -93,6 +93,25 @@ const Datenschutz = () => {
                   </p>
                 </div>
 
+                <div>
+                  <h2 className="text-xl font-semibold mb-4">{content.datenschutz.newsletter.title}</h2>
+                  {content.datenschutz.newsletter.paragraphs.map((paragraph, index) => (
+                    <p key={index} className="text-muted-foreground mb-4">{paragraph}</p>
+                  ))}
+                  <p className="text-muted-foreground">
+                    Mehr dazu: <a href={content.datenschutz.newsletter.linkUrl} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+                      {content.datenschutz.newsletter.linkText}
+                    </a>
+                  </p>
+                </div>
+
+                <div>
+                  <h2 className="text-xl font-semibold mb-4">{content.datenschutz.fonts.title}</h2>
+                  <p className="text-muted-foreground">
+                    {content.datenschutz.fonts.content}
+                  </p>
+                </div>
+
                 <div className="bg-primary/5 p-4 rounded-lg">
                   <p className="text-sm text-muted-foreground">
                     <strong>{content.datenschutz.footer.date}</strong><br />
